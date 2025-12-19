@@ -1,0 +1,19 @@
+==================================================
+ RELATÓRIO DE ANÁLISE AUTOMÁTICA
+==================================================
+
+Volatilidade PETR4: 0.42 (alta)
+Volatilidade VALE3: 0.36 (moderada)
+Volatilidade Ibovespa: 0.24 (mais estável)
+
+Sharpe PETR4: 0.73 → retorno ajustado ao risco razoável
+Sharpe VALE3: 0.56 → desempenho moderado
+Sharpe Ibovespa: 0.33 → benchmark do mercado
+
+Beta PETR4: 1.24 → mais volátil que o índice
+Beta VALE3: 0.92 → acompanha o índice de forma mais moderada
+
+RSI PETR4 (último valor: 38.48) → Neutro
+MACD PETR4 → Tendência de baixa (MACD abaixo da linha de sinal)
+
+✅ Relatório concluído. Confira os gráficos na pasta 'graficos/'.
