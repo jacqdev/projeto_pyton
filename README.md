@@ -52,3 +52,4 @@ O objetivo é mostrar como Python pode ser usado para **coletar dados, calcular 
 
 ## 📂 Estrutura do projeto
 
+"# projeto_pyton" 
